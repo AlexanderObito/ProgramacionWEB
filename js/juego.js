@@ -1,0 +1,10 @@
+angular.module("JuegoTragamonedas", [])
+.controller("ControladorTragamonedas", function ($scope) {
+    $scope.rodillos = [];
+    $scope.girar = function () {
+        for (let i = 0; i < 3; i++) {
+            $scope.rodillos[i] = new Simbolo();
+            $scope.rodillos.forEach((simbolo, index) => simbolo.delay = index * 200);
+        }
+    };
+});
